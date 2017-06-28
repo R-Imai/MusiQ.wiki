@@ -17,6 +17,8 @@
 | self.fs| サンプリングレート| int |
 | self.data| 音声データ| numpy.array |
 | self.window_data| 窓で区切ったデータ(self.windowing後)| numpy.array |
+
+
 <br><br><br><br><br>
 
 `MusiQ.data.__init__(self, path, fs, graph)`<br>
@@ -27,6 +29,8 @@
 | path | 音声データのパス(*.wavも可)| str |
 | fs   | サンプリングレート(*.wavの場合自動で読み込む) *[default: 16000]*| int |
 | graph | グラフの描画 *[default: False]*| bool |
+
+
 <br><br><br><br><br>
 
 `MusiQ.data.windowing(self, length, shift, silent_cut, last_cut, cut_val, data)`<br>
@@ -41,6 +45,8 @@
 | last_cut | 最後の半端部分の削除 *[default: True]*| bool |
 | cut_val　 | 無音削除閾値 *[default: 1000]*| int |
 | data | データ *[default: None]*|  |
+
+
 <br><br><br><br><br>
 
 `MusiQ.data.play(self, data)`<br>
@@ -50,6 +56,8 @@
 | 引数名 | 説明 | 型 |
 |:-----------|:----------- |:------------:|
 | data | データ *[default: self.data]* | list |
+
+
 <br><br><br><br><br>
 
 ### MFCC算出の関数
@@ -66,6 +74,8 @@
 | graph | グラフ化 *[default: False]*| bool |
 | save_name | 保存名 *[default: None]*| str |
 | preEm | プリエンファシスフィルタを使うかどうか *[default: True]*| bool |
+
+
 <br><br><br><br><br>
 
 ### delta特徴量関係の関数
@@ -76,6 +86,8 @@
 | 引数名 | 説明 | 型 |
 |:-----------|:----------- |:------------:|
 | data | デルタを計算したいデータ | 1次元もしくは2次元のlist |
+
+
 <br><br><br><br><br>
 
 ### FFT関係の関数
@@ -89,6 +101,8 @@
 | fs | dataが2次元リストの際のサンプリングレート *[default: None]*| int |
 | graph　 | グラフ描画 *[default: False]*| bool |
 | save_name | グラフ保存名 *[default: None]*| str |
+
+
 <br><br><br><br><br>
 
 
