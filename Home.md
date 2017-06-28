@@ -19,8 +19,9 @@
 | self.window_data| 窓で区切ったデータ(self.windowing後)| numpy.array |
 
 
-<br><br><br><br><br>
+<br><br>
 
+#### 初期化
 `MusiQ.data.__init__(self, path, fs, graph)`<br>
 >音声を読み込み，サンプリングレート等を含めて保存しておく<br>
 
@@ -31,8 +32,9 @@
 | graph | グラフの描画 *[default: False]*| bool |
 
 
-<br><br><br><br><br>
+<br><br>
 
+#### 窓を切る
 `MusiQ.data.windowing(self, length, shift, silent_cut, last_cut, cut_val, data)`<br>
 >窓を切る関数<br>
 >返り値: 分割結果の2次元numpy.array<br>
@@ -47,8 +49,9 @@
 | data | データ *[default: None]*|  |
 
 
-<br><br><br><br><br>
+<br><br>
 
+#### 再生
 `MusiQ.data.play(self, data)`<br>
 >音声の再生を行う．<br>
 >`pyaudio`が必要<br>
@@ -58,7 +61,7 @@
 | data | データ *[default: self.data]* | list |
 
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### MFCC算出の関数
 `MusiQ.mfcc(mq_data, dim, mel, graph, save_name, preEm)`
@@ -76,7 +79,7 @@
 | preEm | プリエンファシスフィルタを使うかどうか *[default: True]*| bool |
 
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### delta特徴量関係の関数
 `MusiQ.delta(data)`<br>
@@ -88,7 +91,7 @@
 | data | デルタを計算したいデータ | 1次元もしくは2次元のlist |
 
 
-<br><br><br><br><br>
+<br><br><br>
 
 ### FFT関係の関数
 `fft(data, fs, graph, save_name)`
@@ -103,7 +106,7 @@
 | save_name | グラフ保存名 *[default: None]*| str |
 
 
-<br><br><br><br><br>
+<br><br><br>
 
 
 
