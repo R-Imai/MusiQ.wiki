@@ -52,10 +52,26 @@
 | data | データ *[default: self.data]* | list |
 <br><br>
 
+### MFCC算出の関数
+`MusiQ.mfcc(mq_data, dim, mel, graph, save_name, preEm)`
+>MFCCを算出する
+>窓が切られているMusiQ.dataが必要
+>返り値: MFCCデータ(二次元のnumpy.array)
+
+| 引数名 | 説明 | 型 |
+|:-----------|:----------- |:------------:|
+| mq_data | データ | MusiQ.data |
+| dim | 次元 *[default: 20]*| int |
+| mel | メルフィルタバンクチャンネル数 *[default: 20]*| int |
+| graph | グラフ化 *[default: False]*| bool |
+| save_name | 保存名 *[default: None]*| str |
+| preEm | プリエンファシスフィルタを使うかどうか *[default: True]*| bool |
+<br><br>
+
 ### delta特徴量関係の関数
 `MusiQ.delta(data)`<br>
 >隣接5データをもちいてdeltaパラメータの算出をおこなう<br>
->返り値: deltaパラメータの2次元numpy.array
+>返り値: deltaパラメータ(numpy.array)
 
 | 引数名 | 説明 | 型 |
 |:-----------|:----------- |:------------:|
